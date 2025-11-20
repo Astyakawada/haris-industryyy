@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Hari Industries Limited</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/site-overrides.css" />
+     <link rel="icon" href="assets/removebg-preview.png" type="images/x-icon">
+    <script defer src="scripts/main.js"></script>
+  </head>
+  <body class="bg-white text-foreground selection:bg-primary selection:text-primary-foreground">
+    <header class="site-header">
+      <div class="site-header__stripe"></div>
+      <div class="site-header__inner">
+        <div class="site-header__brand" data-scroll-link="index.html#home">
+          <div class="site-header__brand-icon">
+           <img src="assets/removebg-preview.png" alt="logo" width="80px">
+          </div>
+          <div>
+            <div class="site-header__title">Hari Industries Limited</div>
+            <div class="text-xs text-gray-600">Pure Nigerian Water - Est. 2025</div>
+          </div>
+        </div>
+        <nav class="site-nav">
+          <a href="index.html#home" class="site-nav__link">Home</a>
+          <a href="about.html" class="site-nav__link">About</a>
+          <a href="products.html" class="site-nav__link">Products</a>
+          <a href="quality.html" class="site-nav__link">Quality</a>
+          <a href="delivery.html" class="site-nav__link">Delivery</a>
+          <a href="contact.html" class="site-nav__link site-nav__link--active" aria-current="page">Contact</a>
+          <a href="login.html" class="site-nav__link">login</a>
+        </nav>
+        <button class="site-header__mobile-toggle" aria-expanded="false" aria-controls="site-nav-mobile">
+          <span class="sr-only">Toggle navigation</span>
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <nav id="site-nav-mobile" class="site-nav-mobile" hidden>
+        <a href="index.html#home" class="site-nav-mobile__link">Home</a>
+        <a href="about.html" class="site-nav-mobile__link">About</a>
+        <a href="products.html" class="site-nav-mobile__link">Products</a>
+        <a href="quality.html" class="site-nav-mobile__link">Quality</a>
+        <a href="delivery.html" class="site-nav-mobile__link">Delivery</a>
+        <a href="contact.html" class="site-nav-mobile__link site-nav-mobile__link--active" aria-current="page">Contact</a>
+        <a href="login.html" class="site-nav__link">login</a>
+      </nav>
+    </header>
+
+    <main class="animate-ready" id="contact">
+      <section class="py-24 bg-gradient-to-b from-white via-gray-50/30 to-white relative overflow-hidden">
+        <div class="absolute top-1/2 left-0 w-96 h-96 bg-gray-300 rounded-full blur-3xl opacity-20"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-gray-400 rounded-full blur-3xl opacity-20"></div>
+
+        <div class="section-inner relative z-10">
+          <div class="max-w-3xl mx-auto text-center mb-16">
+            <h1 class="section-title section-title--green" data-animate="fade-up">Contact Hari Industries</h1>
+            <p class="text-gray-700 max-w-3xl mx-auto text-lg" data-animate="fade-up" data-animate-delay="120">
+              Reach our Kaduna headquarters for deliveries, wholesale pricing, distributorship, or customer care. We respond within one business day.
+            </p>
+          </div>
+
+          <div class="grid lg:grid-cols-2 gap-12" data-animate="fade-up" data-animate-delay="160">
+            <div class="bg-white p-10 rounded-3xl shadow-2xl border border-gray-200">
+              <h2 class="text-gray-900 text-2xl font-semibold mb-8">Send Us a Message</h2>
+              <form data-contact-form class="space-y-6">
+                <div>
+                  <label for="name" class="block text-sm text-gray-700 mb-2">Full Name</label>
+                  <input id="name" name="name" type="text" required placeholder="Your name" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 outline-none transition" />
+                </div>
+                <div>
+                  <label for="email" class="block text-sm text-gray-700 mb-2">Email Address</label>
+                  <input id="email" name="email" type="email" required placeholder="your.email@example.com" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 outline-none transition" />
+                </div>
+                <div>
+                  <label for="phone" class="block text-sm text-gray-700 mb-2">Phone Number</label>
+                  <input id="phone" name="phone" type="tel" placeholder="08125293535" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 outline-none transition" />
+                </div>
+                <div>
+                  <label for="message" class="block text-sm text-gray-700 mb-2">Message</label>
+                  <textarea id="message" name="message" rows="4" required placeholder="Tell us how we can help you..." class="w-full px-4 py-3 rounded-xl border border-gray-200 focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 outline-none transition"></textarea>
+                </div>
+                <button type="submit" class="hero-section__cta w-full">Send Message</button>
+              </form>
+              <p class="text-sm text-gray-500 mt-4">By submitting, you agree to be contacted by Hari Industries customer care.</p>
+            </div>
+
+            <div class="space-y-6">
+              <article class="bg-white p-7 rounded-2xl shadow-lg border border-gray-200" data-animate="fade-up" data-animate-delay="200">
+                <div class="flex gap-5">
+                  <div class="flex-shrink-0">
+                    <div class="w-14 h-14 bg-gradient-to-br from-sky-500 to-blue-600 rounded-2xl flex items-center justify-center shadow-lg">
+                      <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                      </svg>
+                    </div>
+                  </div>
+                  <div>
+                    <h3 class="text-gray-900 mb-3 font-semibold">Factory Address</h3>
+                    <p class="text-sm text-gray-700">Hari Industries Limited</p>
+                    <p class="text-sm text-gray-700"> KLM 3 Zaria-Kano Road. Mararrabar Gwanda.</p>
+                    <p class="text-sm text-gray-700">Zaria, Kaduna State, Nigeria.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="bg-white p-7 rounded-2xl shadow-lg border border-gray-200" data-animate="fade-up" data-animate-delay="260">
+                <div class="flex gap-5">
+                  <div class="w-14 h-14 bg-gradient-to-br from-sky-500 to-blue-600 rounded-2xl flex items-center justify-center shadow-lg">
+                    <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.837 7.163 16 16 16h1.5c.621 0 1.125-.504 1.125-1.125v-2.273c0-.621-.504-1.125-1.125-1.125h-2.25a2.25 2.25 0 0 1-2.25-2.25v-.75a1.5 1.5 0 0 0-1.5-1.5h-3a9.75 9.75 0 0 1-9.75-9.75v-.75A1.5 1.5 0 0 0 3.375 3H1.125C.504 3 0 3.504 0 4.125v2.625Z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="text-gray-900 mb-3 font-semibold">Phone Numbers</h3>
+                    <p class="text-sm text-gray-700"><a href="tel:08093939369" class="hover:text-blue-600 transition-colors">0809 393 9369</a></p>
+                    <p class="text-sm text-gray-700"><a href="tel:08125293535" class="hover:text-blue-600 transition-colors">0812 529 3535</a></p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="bg-white p-7 rounded-2xl shadow-lg border border-gray-200" data-animate="fade-up" data-animate-delay="320">
+                <div class="flex gap-5">
+                  <div class="w-14 h-14 bg-gradient-to-br from-sky-500 to-blue-600 rounded-2xl flex items-center justify-center shadow-lg">
+                    <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.5a2.25 2.25 0 0 1-2.22 0l-7.5-4.5A2.25 2.25 0 0 1 2.25 6.993V6.75" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="text-gray-900 mb-3 font-semibold">Email</h3>
+                    <p class="text-sm text-gray-700"><a href="mailto:Contact@hariindustries.net" class="hover:text-blue-600 transition-colors">Contact@hariindustries.net</a></p>
+                    <p class="text-sm text-gray-700"><a href="mailto:Billing@hariindustries.net" class="hover:text-blue-600 transition-colors">Billing@hariindustries.net</a></p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="bg-white p-7 rounded-2xl shadow-lg border border-gray-200" data-animate="fade-up" data-animate-delay="380">
+                <div class="flex gap-5">
+                  <div class="w-14 h-14 bg-gradient-to-br from-sky-500 to-blue-600 rounded-2xl flex items-center justify-center shadow-lg">
+                    <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="text-gray-900 mb-3 font-semibold">Business Hours</h3>
+                    <p class="text-sm text-gray-700">Monday - Friday: 7:00 AM - 7:00 PM</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="relative overflow-hidden bg-gradient-to-br from-gray-900 to-black p-8 rounded-2xl text-white shadow-2xl" data-animate="fade-up" data-animate-delay="440">
+                <div class="absolute top-0 right-0 w-40 h-40 bg-white/10 rounded-full blur-3xl"></div>
+                <h3 class="text-xl font-semibold mb-4">We Deliver To:</h3>
+                <div class="grid grid-cols-2 gap-3 text-sm">
+                  <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-gray-400 rounded-full"></span>Kaduna State</span>
+                  <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-gray-400 rounded-full"></span>Kano State</span>
+                  <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-gray-400 rounded-full"></span>Katsina State</span>
+                  <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-gray-400 rounded-full"></span>Abuja State</span>
+                </div>
+                <p class="mt-6 text-sm text-gray-200 bg-white/10 backdrop-blur-sm p-3 rounded-lg">
+                  Wholesale distributors wanted in other states! Let’s expand Hari water nationwide together.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  <footer class="site-footer">
+      <div class="site-footer__stripe"></div>
+      <div class="site-footer__inner">
+        <div class="site-footer__grid">
+          <div class="site-footer__about" data-animate="fade-up">
+            <div class="site-footer__brand">
+              <div class="site-footer__brand-icon">
+                <img src="assets/hari logo.png" alt="" width="40px">
+              </div>
+              <div>
+                <div class="uppercase tracking-wide">Hari Industries Limited</div>
+                <div class="text-sm text-gray-300">RC: 7202494 - NAFDAC NO: A1-107756</div>
+              </div>
+            </div>
+            <p class="text-gray-200 mb-6 max-w-md leading-relaxed">
+              A proudly Nigerian water manufacturing company serving Kaduna and North-West Nigeria since 2025. Quality water at affordable prices for every Nigerian home.
+            </p>
+            <div class="site-footer__socials">
+              <a href="#" aria-label="Facebook" class="site-footer__social-link">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                </svg>
+              </a>
+              <a href="#" aria-label="Twitter" class="site-footer__social-link">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+              </a>
+              <a href="#" aria-label="Instagram" class="site-footer__social-link">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+              </a>
+              <a href="https://wa.me/08034567890" aria-label="WhatsApp" class="site-footer__social-link">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div data-animate="fade-up" data-animate-delay="120">
+            <h4 class="site-footer__heading">Quick Links</h4>
+            <ul class="site-footer__list">
+              <li><a href="index.html#home">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="products.html">Products &amp; Prices</a></li>
+              <li><a href="quality.html">Quality Standards</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+          <div data-animate="fade-up" data-animate-delay="220">
+            <h4 class="site-footer__heading">Our Services</h4>
+            <ul class="site-footer__list">
+              <li>Bottled Water</li>
+              <li>Bulk/Wholesale Supply</li>
+              <li>Event Catering</li>
+              <li>Home Delivery</li>
+              <li>Distributorship</li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bottom" data-animate="fade-up" data-animate-delay="320">
+          <p class="text-gray-300">© <span data-current-year></span> Hari Industries Limited. Proudly Nigerian 🇳🇬</p>
+          <div class="site-footer__contact">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21c4.97 0 9-3.806 9-8.5S12 3 12 3 3 7.694 3 12.5 7.03 21 12 21Z" />
+              </svg>
+              KLM 3 Zaria-Kano Road. Mararrabar Gwanda. Zaria, Kaduna State, Nigeria. 
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.837 7.163 16 16 16h1.5c.621 0 1.125-.504 1.125-1.125v-2.273c0-.621-.504-1.125-1.125-1.125h-2.25a2.25 2.25 0 0 1-2.25-2.25v-.75a1.5 1.5 0 0 0-1.5-1.5h-3a9.75 9.75 0 0 1-9.75-9.75v-.75A1.5 1.5 0 0 0 3.375 3H1.125C.504 3 0 3.504 0 4.125v2.625Z" />
+              </svg>
+              <a href="tel:08093939369">08093939369, 08125293535</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
